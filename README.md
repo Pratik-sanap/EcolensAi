@@ -2,6 +2,11 @@
 
 EcoSort AI is a modern, eco-friendly Python web application designed to help households and communities classify waste items, understand recyclability, and obtain correct disposal recommendations. This project directly supports **UN Sustainable Development Goal 12: Responsible Consumption and Production**.
 
+## Screenshots
+
+![Analysis Results](assets/demo_analysis.png)
+![Upload Interface](assets/demo_upload.png)
+
 ## Features
 
 1. **Smart Waste Identifier**: Upload photos of household objects (JPG, PNG, JPEG) and get live analysis using Google Gemini.
