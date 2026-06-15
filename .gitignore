@@ -1,0 +1,24 @@
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv/
+
+# Streamlit secrets and local env files
+.env
+.streamlit/secrets.toml
+
+# Local Databases
+ecosort_history.db
+*.sqlite3
+*.db
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# OS generated files
+.DS_Store
+Thumbs.db
