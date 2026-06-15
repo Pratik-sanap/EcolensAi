@@ -6,6 +6,9 @@ EcoSort AI is a modern, eco-friendly Python web application designed to help hou
 
 ![Analysis Results](assets/demo_analysis.png)
 ![Upload Interface](assets/demo_upload.png)
+![Dashboard Metrics](assets/demo_capture_1.png)
+![History Log](assets/demo_capture_2.png)
+![Additional Features](assets/demo_additional.png)
 
 ## Features
 
